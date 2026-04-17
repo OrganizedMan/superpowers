@@ -38,6 +38,8 @@ Install the plugin from Anthropic's official marketplace:
 /plugin install superpowers@claude-plugins-official
 ```
 
+> **Claude Code CLI only.** The `/plugin` command requires Claude Code running in a terminal or desktop app. It is not available in the Claude.ai web or mobile app.
+
 ### Claude Code (Superpowers Marketplace)
 
 The Superpowers marketplace provides Superpowers and some other related plugins for Claude Code.
